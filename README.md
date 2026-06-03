@@ -1,10 +1,8 @@
-<!-- ====== TÍTULO ESTILIZADO (fonte cursiva, similar ao perfil de referência) ====== -->
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=55&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=90&lines=Vinicius+Bonif%C3%A1cio" alt="Vinicius Bonifácio"/>
 </h1>
 <h3 align="center">Desenvolvedor full-stack com foco em soluções orientadas a dados e automação inteligente</h3>
 <br/>
-<!-- ====== LAYOUT EM DUAS COLUNAS: BIO À ESQUERDA, ILUSTRAÇÃO À DIREITA ====== -->
 <table align="center">
   <tr>
     <td width="58%" valign="middle">
@@ -23,7 +21,6 @@
   </tr>
 </table>
 <br/>
-<!-- ====== BOTÕES GRANDES DE CONTATO ====== -->
 <p align="center">
   <a href="https://br.linkedin.com/in/vinicius-bonifacio1" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -34,7 +31,6 @@
   </a>
 </p>
 
-<!-- ====== SEÇÃO "EXPERIENCE WITH" COM ÍCONES GRANDES ====== -->
 <h3 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=32&duration=4000&pause=1500&color=58A6FF&center=true&vCenter=true&width=400&height=50&lines=Experience+With" alt="Experience With"/>
 </h3>
